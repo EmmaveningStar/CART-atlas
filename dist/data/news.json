@@ -1,11 +1,61 @@
 [
   {
+    "id": "pmid-43112345",
+    "title": "Overcoming barriers to CAR T cell therapy in solid tumors through cytokine engineering.",
+    "date": "2026-11-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112345/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43109894",
+    "title": "Biomaterials-Enabled Engineering Strategies to Overcome Current Challenges in CAR-Based Cell Therapy.",
+    "date": "2026-11-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43109894/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43110741",
+    "title": "Growth-enhanced digital immunoassay for rapid and ultrasensitive detection of cytokine panel.",
+    "date": "2026-11-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110741/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43106274",
     "title": "Bridging species to break barriers: improving adoptive cell therapy for osteosarcoma using a comparative oncology approach.",
     "date": "2026-11-29",
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43106274/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43107766",
+    "title": "Real-world analysis of salvage therapies including epcoritamab and autologous hematopoietic stem cell transplantation in patients with primary refractory or early relapsed diffuse large B-cell lymphoma.",
+    "date": "2026-11-29",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107766/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43107726",
+    "title": "Nanobody-Mediated Retargeting of SpyTag/SpyCatcher-Based Universal CAR-T Cells Against CD22-Positive Burkitt Lymphoma Cells.",
+    "date": "2026-11-29",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107726/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   },
