@@ -1,5 +1,115 @@
 [
   {
+    "id": "pmid-43131465",
+    "title": "Comparing the Immune Mechanisms and Efficacy of Lympho-Depleting Therapies in Multiple Sclerosis.",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131465/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43131420",
+    "title": "Non-gene-editing allogeneic anti-CD19 CAR-T therapy for adults with R/R B-ALL: a first-in-human phase I trial.",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131420/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43131376",
+    "title": "Did CAR T cell therapies for blood cancer teach the wrong lesson?",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131376/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43131209",
+    "title": "T-cell-intrinsic factors influencing chimeric antigen receptor T-cell persistence and outcomes in hematological cancers.",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131209/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43130953",
+    "title": "Lower Postinfusion Resource Utilization in Relapsed/Refractory Multiple Myeloma Based on Evidence Comparing Outpatient versus Inpatient Cilta-cel Administration in Evolving Clinical Practice.",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130953/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43130376",
+    "title": "Investigational drugs in early phase trials for Waldenström macroglobulinemia.",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130376/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43128212",
+    "title": "Emerging drugs and cellular therapies in chronic lymphocytic leukemia.",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128212/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43129174",
+    "title": "Targeting the ZNF83-WISP2 Axis Overcomes Metastasis and Immunotherapy Resistance in Renal Cell Carcinoma.",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129174/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43126978",
+    "title": "Immunotherapy in non-small cell lung cancer: from fundamental mechanisms to clinical translation.",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126978/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43129717",
+    "title": "Biomarkers for the Early Prediction of Cytokine Release Syndrome After CAR-T Cell Therapy in Hematological Malignancies: Mechanisms and Clinical Application.",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129717/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43128902",
+    "title": "Post-CAR-T Maintenance Therapy in High-Risk B-Cell Lymphomas: A Risk-Stratified and Mechanism-Matched Decision Framework.",
+    "date": "2026-12-03",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128902/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43121989",
     "title": "Advances in T Cell - B Cell Interaction Networks in Idiopathic Membranous Nephropathy: From Immunological Mechanisms to Precision Therapeutics.",
     "date": "2026-12-02",
@@ -86,6 +196,26 @@
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43121985/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43126464",
+    "title": "Cardiovascular Toxicities Across the Spectrum of Cancer Immunotherapies: What the cardiologists need to know.",
+    "date": "2026-12-02",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126464/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43126402",
+    "title": "Pre-febrile Vital Sign Dynamics Stratify Bloodstream Infection Risk at the Onset of Nosocomial Fever in Hematological Patients.",
+    "date": "2026-12-02",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126402/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   },
@@ -1900,6 +2030,16 @@
     "review": "自動匯入・未審閱"
   },
   {
+    "id": "pmid-43020058",
+    "title": "LILRB1 as a novel therapeutic target for CAR-T therapy in diffuse large B cell lymphoma.",
+    "date": "2026-11-12",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43020058/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43011237",
     "title": "CRISPR Technology: From Bench to Bedside Applications.",
     "date": "2026-11-11",
@@ -2576,6 +2716,16 @@
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42988508/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-42988716",
+    "title": "AI-Driven Structural Analysis Clarifies Novel TNFRSF17 Variants of Uncertain Significance as Candidate Resistance Mechanisms to BCMA-Targeted Immunotherapies in Multiple Myeloma.",
+    "date": "2026-11-05",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42988716/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   },
