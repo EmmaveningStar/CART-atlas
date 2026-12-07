@@ -1,5 +1,45 @@
 [
   {
+    "id": "pmid-43144743",
+    "title": "Beyond antigen loss: tumour-cell plasticity, T-cell dysfunction and the microenvironment in resistance to CAR-T and bispecific therapy.",
+    "date": "2026-12-07",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144743/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43142312",
+    "title": "Modular virus-specific CAR-T cells derived from cryopreserved healthy donor VSTs support the development of an off-the-shelf CAR-T cell immunotherapy platform.",
+    "date": "2026-12-06",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142312/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43140808",
+    "title": "The gut microbiome in acute leukemia: dysbiosis, host interactions and clinical translations-a narrative review.",
+    "date": "2026-12-06",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140808/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43142548",
+    "title": "CAR T-cell Therapy Beyond Pediatric Leukemia: A Comparison to the Central Nervous System and Solid Tumor CAR T-cell Experience.",
+    "date": "2026-12-06",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142548/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43139996",
     "title": "Delayed progressive kidney disease associated with chimeric antigen receptor T-cell therapy in a patient with diffuse large B-cell lymphoma.",
     "date": "2026-12-05",
