@@ -1,11 +1,111 @@
 [
   {
+    "id": "pmid-43150531",
+    "title": "Effectiveness of online mindfulness-based interventions on perceived stress, depression, anxiety, and fatigue of hematological malignancies patients after chimeric antigen receptor T-cell therapy: A randomized controlled trial.",
+    "date": "2026-12-08",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43150531/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43144743",
     "title": "Beyond antigen loss: tumour-cell plasticity, T-cell dysfunction and the microenvironment in resistance to CAR-T and bispecific therapy.",
     "date": "2026-12-07",
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43144743/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43147543",
+    "title": "Platelet transfusion refractoriness in the immunotherapy era: from mechanism-based diagnosis to precision support and emerging therapies.",
+    "date": "2026-12-07",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147543/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43148828",
+    "title": "Decoding CAR-T Cell Exhaustion, Therapeutic Resistance, and Clinical Consequences in Precision Oncology.",
+    "date": "2026-12-07",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148828/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43148715",
+    "title": "Pre-existing Cognitive Impairment is Associated with Reduced Long-term Survival Following Chimeric Antigen Receptor T-cell Therapy for Non-Hodgkin's Lymphoma.",
+    "date": "2026-12-07",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148715/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43148565",
+    "title": "Engineered T cells extensively populate the healthy brain via calibrated signaling.",
+    "date": "2026-12-07",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148565/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43148111",
+    "title": "Chimeric Antigen Receptor T-Cell Therapy in Early Relapse: Optimizing Timing, Sequencing, and Outcomes in Multiple Myeloma.",
+    "date": "2026-12-07",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148111/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43146831",
+    "title": "Quantification of Real-World Hospital Resource Use: A Process-Based Micro-Costing Analysis of CAR-T Cell Therapy in Germany.",
+    "date": "2026-12-07",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146831/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43146377",
+    "title": "Beyond response rates: towards personalized CAR T-cell therapy in clinical practice.",
+    "date": "2026-12-07",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146377/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43147985",
+    "title": "Factors predicting response to CAR T cells in relapsed or refractory large B cell lymphoma.",
+    "date": "2026-12-07",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147985/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43145924",
+    "title": "Long-Term Safety Monitoring of Lentiviral CAR-T Therapies: Pharmacovigilance Gaps in Redosing, Sustainability, and Signal Detection Infrastructure.",
+    "date": "2026-12-07",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145924/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   },
