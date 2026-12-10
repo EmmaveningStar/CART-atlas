@@ -1,5 +1,125 @@
 [
   {
+    "id": "pmid-43162322",
+    "title": "Impact of age on approach to treatment and outcomes in relapsed/refractory large B-cell lymphoma.",
+    "date": "2026-12-10",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162322/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43162316",
+    "title": "Split-signaling CAR T cells co-targeting CLEC12A and TIM3 for selective acute myeloid leukemia therapy.",
+    "date": "2026-12-10",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162316/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43161472",
+    "title": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4+ T cells.",
+    "date": "2026-12-10",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161472/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43161409",
+    "title": "Longitudinal cognitive outcomes following CAR-T cell therapy in patients with hematologic malignancies: a prospective study.",
+    "date": "2026-12-10",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161409/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43161430",
+    "title": "RNA therapeutics expanded: recent advances and emerging platforms.",
+    "date": "2026-12-10",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161430/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "source-4737a085101f0891809cad5e",
+    "title": "Kymriah / EU：來源頁面有異動",
+    "date": "2026-12-10",
+    "type": "來源異動",
+    "source": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kymriah",
+    "summary": "頁面文字變更可能來自版面或非核准內容。待人工核對，不自動變更核准狀態。",
+    "review": "待人工核對"
+  },
+  {
+    "id": "source-6917c321f6726189aaece16d",
+    "title": "Yescarta / EU：來源頁面有異動",
+    "date": "2026-12-10",
+    "type": "來源異動",
+    "source": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yescarta",
+    "summary": "頁面文字變更可能來自版面或非核准內容。待人工核對，不自動變更核准狀態。",
+    "review": "待人工核對"
+  },
+  {
+    "id": "source-90009a0f54abd6f135b6cc91",
+    "title": "Tecartus / EU：來源頁面有異動",
+    "date": "2026-12-10",
+    "type": "來源異動",
+    "source": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecartus",
+    "summary": "頁面文字變更可能來自版面或非核准內容。待人工核對，不自動變更核准狀態。",
+    "review": "待人工核對"
+  },
+  {
+    "id": "source-0b4adf2c6fbf21402ec477d0",
+    "title": "Breyanzi / EU：來源頁面有異動",
+    "date": "2026-12-10",
+    "type": "來源異動",
+    "source": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi",
+    "summary": "頁面文字變更可能來自版面或非核准內容。待人工核對，不自動變更核准狀態。",
+    "review": "待人工核對"
+  },
+  {
+    "id": "source-1f912efd7b9f36ee0eeb5975",
+    "title": "Abecma / EU：來源頁面有異動",
+    "date": "2026-12-10",
+    "type": "來源異動",
+    "source": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/abecma",
+    "summary": "頁面文字變更可能來自版面或非核准內容。待人工核對，不自動變更核准狀態。",
+    "review": "待人工核對"
+  },
+  {
+    "id": "source-60d85efa62e2e9a0009c21a8",
+    "title": "Carvykti / EU：來源頁面有異動",
+    "date": "2026-12-10",
+    "type": "來源異動",
+    "source": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/carvykti",
+    "summary": "頁面文字變更可能來自版面或非核准內容。待人工核對，不自動變更核准狀態。",
+    "review": "待人工核對"
+  },
+  {
+    "id": "source-98efef4bf3a7a0f9cabd5ea9",
+    "title": "Aucatzyl / EU：來源頁面有異動",
+    "date": "2026-12-10",
+    "type": "來源異動",
+    "source": "EMA",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aucatzyl",
+    "summary": "頁面文字變更可能來自版面或非核准內容。待人工核對，不自動變更核准狀態。",
+    "review": "待人工核對"
+  },
+  {
     "id": "pmid-43155754",
     "title": "Trajectories of the EUSTAR ACTIVITY INDEX, American College of Rheumatology Scleroderma Composite Index (ACR CRISS) and Revised CRISS in patients treated with the CD19-CAR T-cell with diffuse cutaneous systemic sclerosis.",
     "date": "2026-12-09",
@@ -80,6 +200,116 @@
     "review": "自動匯入・未審閱"
   },
   {
+    "id": "pmid-43157232",
+    "title": "Erratum: Lentiviral-mediated panErbB CAR-T cell therapy against head and neck squamous cell carcinomas for patients with Fanconi anemia.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157232/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43159311",
+    "title": "Depth of lymphodepletion, measured by IL-15, as a modifiable risk factor for neurotoxicity and nonrelapse mortality.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159311/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43159657",
+    "title": "Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159657/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43159656",
+    "title": "Mitigating Toxic Effects of CAR T-Cell Therapy for Autoimmune Disease.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159656/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43161056",
+    "title": "Suprachoroidal delivery of HER2-specific CAR-T/NK cells eradicated intraocular uveal melanoma and preserved vision.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161056/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43159442",
+    "title": "Applying in use stability evidence to South American trials of biologics and advanced therapies.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159442/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43159318",
+    "title": "Intact mitochondrial transfer drives metabolic remodeling and improves CAR-T cell anti-tumor efficacy.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159318/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43158964",
+    "title": "Mechanism-Guided Cellular Immunotherapy in Multiple Myeloma: Clinical Strategies, Resistance Biology, and Future Directions.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158964/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43158434",
+    "title": "Cutaneous adverse events associated with chimeric antigen receptor T-cell therapy: A meta-analysis.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158434/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43158279",
+    "title": "Comparative outcomes of lisocabtagene maraleucel versus an external control arm of real-world patients with third-line or later relapsed or refractory mantle cell lymphoma.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158279/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43157044",
+    "title": "Cancer Immunoresistance: Molecular Mechanisms and Development of Overcoming Strategies.",
+    "date": "2026-12-09",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157044/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43150531",
     "title": "Effectiveness of online mindfulness-based interventions on perceived stress, depression, anxiety, and fatigue of hematological malignancies patients after chimeric antigen receptor T-cell therapy: A randomized controlled trial.",
     "date": "2026-12-08",
@@ -151,7 +381,7 @@
   },
   {
     "id": "pmid-43144743",
-    "title": "Beyond antigen loss: tumour-cell plasticity, T-cell dysfunction and the microenvironment in resistance to CAR-T and bispecific therapy.",
+    "title": "Beyond antigen loss: Tumour-cell plasticity, T-cell dysfunction and the microenvironment in resistance to CAR-T and bispecific therapy.",
     "date": "2026-12-07",
     "type": "研究文獻",
     "source": "PubMed",
