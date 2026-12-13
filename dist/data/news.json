@@ -1,5 +1,55 @@
 [
   {
+    "id": "pmid-43180029",
+    "title": "Current insights into lipid nanocarriers in the management of hematological cancers.",
+    "date": "2026-12-13",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180029/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43179725",
+    "title": "Obecabtagene autoleucel in adult R/R B-ALL: deep molecular remission as a predictor of outcomes.",
+    "date": "2026-12-13",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179725/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43179223",
+    "title": "Enhanced Metabolic Fitness and Improved Tumor Control in TRAC-Disrupted CD19 CAR T Cells after Tumor Rechallenge.",
+    "date": "2026-12-13",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179223/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43179047",
+    "title": "CAR-based cellular therapy in acute myeloid leukemia: navigating a constrained therapeutic window.",
+    "date": "2026-12-13",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179047/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43180837",
+    "title": "Yupingfeng for Thrombocytopenia Following CAR-T Cell Therapy and Bispecific Antibody Treatment: A Case Series.",
+    "date": "2026-12-13",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180837/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43173253",
     "title": "In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes.",
     "date": "2026-12-12",
@@ -401,7 +451,7 @@
   },
   {
     "id": "pmid-43166775",
-    "title": "Claudin 18.2 in Digestive System Tumors: An Updated Overview of Biology, Pathology, and Clinical Perspectives.",
+    "title": "Claudin 18.2 in digestive system tumors: An updated overview of biology, pathology, and clinical perspectives.",
     "date": "2026-12-10",
     "type": "研究文獻",
     "source": "PubMed",
@@ -721,7 +771,7 @@
   },
   {
     "id": "pmid-43148828",
-    "title": "Decoding CAR-T Cell Exhaustion, Therapeutic Resistance, and Clinical Consequences in Precision Oncology.",
+    "title": "Decoding CAR-T cell exhaustion, therapeutic resistance, and clinical consequences in precision oncology.",
     "date": "2026-12-07",
     "type": "研究文獻",
     "source": "PubMed",
