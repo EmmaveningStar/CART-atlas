@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-13T13:29:04.300915+00:00",
+  "lastAttempt": "2026-12-14T14:06:46.213059+00:00",
   "lastSuccess": null,
   "mode": "GitHub Actions 每日更新",
   "sources": {
@@ -9,12 +9,12 @@
     "PubMed": {
       "status": "成功",
       "count": 100,
-      "checkedAt": "2026-12-13T13:29:04.300915+00:00"
+      "checkedAt": "2026-12-14T14:06:46.213059+00:00"
     },
     "主管機關監測": {
-      "status": "10 頁失敗・保留舊雜湊",
+      "status": "9 頁失敗・保留舊雜湊",
       "count": 17,
-      "checkedAt": "2026-12-13T13:29:04.300915+00:00",
+      "checkedAt": "2026-12-14T14:06:46.213059+00:00",
       "errors": [
         {
           "name": "Kymriah / US",
@@ -39,10 +39,6 @@
         {
           "name": "Carvykti / US",
           "error": "HTTP Error 404: Not Found"
-        },
-        {
-          "name": "Carvykti / EU",
-          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "name": "Aucatzyl / US",
