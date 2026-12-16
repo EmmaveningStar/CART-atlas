@@ -1,5 +1,55 @@
 [
   {
+    "id": "pmid-43194667",
+    "title": "Neuropsychiatric systemic lupus erythematosus: emerging insights into pathogenesis, diagnosis, and management.",
+    "date": "2026-12-16",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194667/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43194665",
+    "title": "Repurposing mRNA Vaccines as Universal Boosters to Potentiate Adoptive T Cell Therapy for Solid Tumors.",
+    "date": "2026-12-16",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194665/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43194652",
+    "title": "Biobehavioral science in chimeric antigen receptor T-cell therapy for cancer: A contemporary narrative review.",
+    "date": "2026-12-16",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194652/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43194221",
+    "title": "BCMA-directed CAR T-cell retreatment following prior BCMA CAR T-cell therapy in relapsed/refractory multiple myeloma: clinical outcomes and factors associated with response.",
+    "date": "2026-12-16",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194221/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43193599",
+    "title": "Author Correction: In vivo chimeric antigen receptor (CAR)-T cell therapy.",
+    "date": "2026-12-16",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193599/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43190507",
     "title": "Adoptive cell therapy in gynecologic malignancies.",
     "date": "2026-12-15",
@@ -76,6 +126,66 @@
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43189683/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43191621",
+    "title": "The enhancer-mediator-promoter axis dosage fine-tunes the stem-like potential and anti-tumor immunity of TCR-T and CAR-T cells.",
+    "date": "2026-12-15",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191621/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43191175",
+    "title": "Diffuse midline glioma: from deeper biologic understanding to clinical progress.",
+    "date": "2026-12-15",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191175/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43192867",
+    "title": "Beyond Fusion Partners: Clinical and Genomic Correlates of Outcomes After Allogeneic Hematopoietic Stem Cell Transplantation in MEF2D-Rearranged Acute Lymphoblastic Leukemia.",
+    "date": "2026-12-15",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192867/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43192739",
+    "title": "Clonal evolution and marrow vulnerability after CAR T-Cell therapy: Insights into secondary myeloid neoplasms.",
+    "date": "2026-12-15",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192739/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43192117",
+    "title": "Localized cytokine release syndrome (L-CRS) following CAR T-cell therapy in a patient with primary central nervous system lymphoma: a case report.",
+    "date": "2026-12-15",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192117/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43191441",
+    "title": "Immune effector cell-associated haemophagocytic lymphohistiocytosis-like syndrome.",
+    "date": "2026-12-15",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191441/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   },
