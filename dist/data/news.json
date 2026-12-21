@@ -1,5 +1,65 @@
 [
   {
+    "id": "pmid-43214676",
+    "title": "Chimeric antigen receptor macrophages: Basic mechanisms and cutting-edge advances in multidisease therapy.",
+    "date": "2026-12-20",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214676/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43217077",
+    "title": "Low-incidence adverse events (AEs): An emerging challenge in chimeric antigen receptor T-cell (CAR-T) therapy.",
+    "date": "2026-12-20",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217077/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43216707",
+    "title": "Platelet transfusion after CAR T-cell therapy: Prognostic marker or potential modifier of therapy outcomes?",
+    "date": "2026-12-20",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216707/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43216341",
+    "title": "Comparative phenotypic and functional analysis of HER2- and NKG2D-based CAR-T cells in synovial sarcoma.",
+    "date": "2026-12-20",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216341/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43216062",
+    "title": "Direct injection into secondary lymphoid organs as a nonconventional strategy to enhance cancer vaccine potency.",
+    "date": "2026-12-20",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216062/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43216382",
+    "title": "Rapid progression to severe ICANS following symptom onset: real-world evidence to inform CAR T-cell nursing practice.",
+    "date": "2026-12-20",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216382/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43212743",
     "title": "Comparative Safety Profiles of Gene Therapy and RNA Therapy: A Multidatabase Pharmacovigilance Study Using FAERS, CVARD, and JADER.",
     "date": "2026-12-19",
@@ -351,7 +411,7 @@
   },
   {
     "id": "pmid-43198628",
-    "title": "Beyond dermatomyositis: The expanding clinical and biological Spectrum of anti-MDA5 syndrome.",
+    "title": "Beyond dermatomyositis: The expanding clinical and biological spectrum of anti-MDA5 syndrome.",
     "date": "2026-12-16",
     "type": "研究文獻",
     "source": "PubMed",
