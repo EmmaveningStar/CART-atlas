@@ -1,5 +1,95 @@
 [
   {
+    "id": "pmid-43228705",
+    "title": "The Immunotherapy Triad in Acute Leukemia: Closing the Gaps Between CAR-T Cells, Antibodies, and Vaccines for a Synergistic Ecosystem.",
+    "date": "2026-12-22",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228705/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43228033",
+    "title": "Targeting CLDN18.2 in Gastrointestinal Malignancies: Clinical Evidence, Therapeutic Modalities, and Future Directions.",
+    "date": "2026-12-22",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228033/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43227042",
+    "title": "Targeting ANTXR1/TEM8: molecular implications for heart disease and cancer therapies.",
+    "date": "2026-12-22",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227042/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43226893",
+    "title": "Patient Information Resources for Chimeric Antigen Receptor (CAR) T-cell Therapy: Readability, Quality, and Communication of Mortality and Intensive Care Risk.",
+    "date": "2026-12-22",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226893/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43226257",
+    "title": "AI-Guided scFv Optimization Enhances CAR-T Cell Selectivity and Efficacy in Solid Tumors.",
+    "date": "2026-12-22",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226257/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43224448",
+    "title": "Long-term follow-up of three patients receiving in vivo CD19 CAR-T cell therapy for relapsed or refractory diffuse large B-cell lymphoma.",
+    "date": "2026-12-22",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43224448/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43224376",
+    "title": "Emerging frontiers in cancer immunotherapy.",
+    "date": "2026-12-22",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43224376/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43225763",
+    "title": "Low T-cell Responses to Phytohemagglutinin Are Associated With Increased Viral Infection Risk Early After CAR-T-cell Therapy.",
+    "date": "2026-12-22",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225763/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43224536",
+    "title": "Phase I/II study of trovocabtagene autoleucel, a BCMA CAR-T, combined with ASCT in UHR MM and pPCL.",
+    "date": "2026-12-22",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43224536/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43219666",
     "title": "Secondary central nervous system involvement in patients with primary mediastinal large B-cell lymphoma: a multicentre retrospective cohort study.",
     "date": "2026-12-21",
