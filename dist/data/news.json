@@ -50,6 +50,66 @@
     "review": "自動匯入・未審閱"
   },
   {
+    "id": "pmid-43234390",
+    "title": "Repeated Campylobacter infections Following Chemotherapy against Follicular Lymphoma: A Report of Two Cases.",
+    "date": "2026-12-23",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234390/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43234692",
+    "title": "The next frontier of treatment for hepatic fibrosis: Gene and cell therapies.",
+    "date": "2026-12-23",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234692/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43233967",
+    "title": "Phase 1/2a trial of IMC002, VHH-based anti-CLDN18.2 CAR-T in advanced gastric/gastroesophageal junction adenocarcinoma and pancreatic cancers.",
+    "date": "2026-12-23",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233967/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43233798",
+    "title": "Efficacy of targeted therapies in TP53-mutated mantle cell lymphoma: A systematic review and meta-analysis.",
+    "date": "2026-12-23",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233798/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43233723",
+    "title": "High-grade glioma in the era of precision oncology: Molecular classification, biology and therapeutic targeting.",
+    "date": "2026-12-23",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233723/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43233508",
+    "title": "Age and cytomegalovirus reactivation during bispecific antibody therapy in relapsed/refractory multiple myeloma.",
+    "date": "2026-12-23",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233508/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43228705",
     "title": "The Immunotherapy Triad in Acute Leukemia: Closing the Gaps Between CAR-T Cells, Antibodies, and Vaccines for a Synergistic Ecosystem.",
     "date": "2026-12-22",
@@ -61,7 +121,7 @@
   },
   {
     "id": "pmid-43228033",
-    "title": "Targeting CLDN18.2 in Gastrointestinal Malignancies: Clinical Evidence, Therapeutic Modalities, and Future Directions.",
+    "title": "Targeting CLDN18.2 in gastrointestinal malignancies: Clinical evidence, therapeutic modalities, and future directions.",
     "date": "2026-12-22",
     "type": "研究文獻",
     "source": "PubMed",
@@ -5938,55 +5998,5 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42849114/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42847438",
-    "title": "Early Integration of CAR T-Cell Therapy in Mantle Cell Lymphoma: Expert Opinion in the Era of BTK Inhibitors.",
-    "date": "2026-10-08",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42847438/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42847201",
-    "title": "Automated Production of Gene-Edited CAR-T Cells for People Living with HIV.",
-    "date": "2026-10-08",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42847201/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42841327",
-    "title": "Bridging the gap in cell and gene therapy: addressing operational and financial barriers to achieve sustainable access.",
-    "date": "2026-10-07",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42841327/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "fda-mzl",
-    "title": "Breyanzi 在美國新增邊緣區淋巴瘤適應症",
-    "date": "2025-12-04",
-    "type": "核准消息",
-    "source": "FDA",
-    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-car-t-cell-therapy-marginal-zone-lymphoma-us",
-    "summary": "適用於至少接受過兩線全身治療的成人復發或難治型 MZL。這是歷史事件回顧，並非今日新聞。",
-    "review": "已核對"
-  },
-  {
-    "id": "ema-obe",
-    "title": "Aucatzyl 獲歐盟附條件核准",
-    "date": "2025-07-17",
-    "type": "核准消息",
-    "source": "EMA",
-    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aucatzyl",
-    "summary": "歐盟適用於26歲以上復發或難治型 B-ALL，年齡範圍與美國不同。",
-    "review": "已核對"
   }
 ]
