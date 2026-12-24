@@ -1,4 +1,5 @@
 """Import public research data; never infer approval status."""
+import urllib.error
 import datetime as dt, hashlib, json, pathlib, re, sys, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 DATA=pathlib.Path(__file__).resolve().parents[1]/'dist/data'
 def load(name,default):
@@ -65,6 +66,7 @@ def run():
     except Exception as e:
         fail.append('PubMed');health['sources']['PubMed']={'status':'失敗・保留舊資料','error':str(e)}
     hashes=load('source-hashes',{});monitors=load('monitors',[]);errors=[]
+    hard_error=False
     for monitor in monitors:
         url=monitor['url']
         try:
@@ -75,10 +77,16 @@ def run():
                 key='source-'+hashlib.sha256((url+digest).encode()).hexdigest()[:24]
                 news[key]=dict(id=key,title=monitor['name']+'：來源頁面有異動',date=today,type='來源異動',source=monitor['agency'],url=url,summary='頁面文字變更可能來自版面或非核准內容。待人工核對，不自動變更核准狀態。',review='待人工核對')
             hashes[url]=digest
-        except Exception as e:errors.append({'name':monitor['name'],'error':str(e)})
+        except Exception as e:
+            errors.append({'name':monitor['name'],'error':str(e)})
+            if isinstance(e,urllib.error.HTTPError) and e.code in (404,412):
+                print(f"::warning::{monitor['name']} HTTP {e.code} - retained previous hash. Check {url}")
+            else:
+                hard_error=True
+                print(f"Monitor failed: {monitor['name']} {e}")
     health['sources']['主管機關監測']={'status':'成功' if not errors else f'{len(errors)} 頁失敗・保留舊雜湊','count':len(monitors),'checkedAt':now,'errors':errors}
-    if errors:fail.append('regulators')
-    if not fail:health['lastSuccess']=now
+    if hard_error or len(errors)==len(monitors):fail.append('regulators')
+    if not fail and not errors:health['lastSuccess']=now
     save('news',sorted(news.values(),key=lambda x:x['date'],reverse=True)[:600]);save('source-hashes',hashes);save('health',health)
     print(json.dumps({'failures':fail,'newsCount':len(news),'lastAttempt':now}))
     return bool(fail)
