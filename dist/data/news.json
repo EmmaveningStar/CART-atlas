@@ -1,5 +1,95 @@
 [
   {
+    "id": "source-1ccd39cd1f983c34d1c502df",
+    "title": "Tecartus / US：來源頁面有異動",
+    "date": "2026-12-25",
+    "type": "來源異動",
+    "source": "FDA",
+    "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecartus",
+    "summary": "頁面文字變更可能來自版面或非核准內容。待人工核對，不自動變更核准狀態。",
+    "review": "待人工核對"
+  },
+  {
+    "id": "source-64e53025fdb3a3139d03c413",
+    "title": "FDA 細胞與基因治療核准清單：來源頁面有異動",
+    "date": "2026-12-25",
+    "type": "來源異動",
+    "source": "FDA",
+    "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+    "summary": "頁面文字變更可能來自版面或非核准內容。待人工核對，不自動變更核准狀態。",
+    "review": "待人工核對"
+  },
+  {
+    "id": "pmid-43241194",
+    "title": "The long and winding road towards CAR T-cell therapy in hepatocellular carcinoma.",
+    "date": "2026-12-24",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241194/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43241116",
+    "title": "Allogeneic chimeric antigen receptor (CAR) T cell therapy targeting B7-H3 or IL-13Rα2 in recurrent high-grade glioma: a preclinical and phase I clinical study.",
+    "date": "2026-12-24",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241116/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43240724",
+    "title": "Intercellular adhesion molecule 1 (ICAM-1) in breast cancer pathogenesis and its clinical significance.",
+    "date": "2026-12-24",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240724/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43234942",
+    "title": "Inflammatory remodeling of the spatial bone marrow niche drives cytopenias after CAR T cell therapy of multiple myeloma.",
+    "date": "2026-12-24",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234942/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43239636",
+    "title": "Modified haploidentical CLL1-CD7 CAR-T cells engineered to eradicate AML cells and minimize the risk of host-versus-graft reaction by eliminating autologous T cells.",
+    "date": "2026-12-24",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239636/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43238065",
+    "title": "Bridging Translational Disparities in T-Cell-Redirecting Therapy Through Academic-Community Collaboration: The ICE-T Congress as a Proposed Model.",
+    "date": "2026-12-24",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238065/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43235801",
+    "title": "[Construction and validation of a nomogram for predicting early severe immune effector cell-associated hematotoxicity in children with hematological malignancies treated with CAR-T therapy].",
+    "date": "2026-12-24",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235801/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43233283",
     "title": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid.",
     "date": "2026-12-23",
@@ -5906,96 +5996,6 @@
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42859877/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42854918",
-    "title": "Focused ultrasound for reshaping the immune microenvironment in glioblastoma.",
-    "date": "2026-10-09",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42854918/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42850288",
-    "title": "Validation and analysis of 12,000 AI-driven CAR-T designs in the Bits to Binders competition.",
-    "date": "2026-10-09",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42850288/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42850287",
-    "title": "Crowdsourcing functional cell therapy binders from generative artificial intelligence.",
-    "date": "2026-10-09",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42850287/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42854615",
-    "title": "Pre-clinical validation of OSCAR-3 mRNA-based CAR T cells for targeting osteosarcomas.",
-    "date": "2026-10-09",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42854615/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42854614",
-    "title": "Early detection of chimeric antigen receptor-T-associated neurotoxicity via cytokine monitoring in serum.",
-    "date": "2026-10-09",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42854614/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42854612",
-    "title": "Integrated T-cell enrichment, static transduction, and expansion in gas-permeable bioreactors for adoptive cell therapy.",
-    "date": "2026-10-09",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42854612/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42854611",
-    "title": "Hypoxia during GPC2-CAR T-cell manufacturing compromises cell expansion and cytotoxic capacity.",
-    "date": "2026-10-09",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42854611/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42854609",
-    "title": "Phenotype-outcome standards must guide personalized CAR-T manufacturing.",
-    "date": "2026-10-09",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42854609/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42849114",
-    "title": "Engineering CAR-T cell therapies for digestive tract cancer: advances, challenges, and strategies to overcome tumor heterogeneity and immunosuppressive barriers.",
-    "date": "2026-10-08",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42849114/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   }
