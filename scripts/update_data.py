@@ -1,5 +1,6 @@
 """Import public research data; never infer approval status."""
 import urllib.error
+from email.utils import parsedate_to_datetime
 import datetime as dt, hashlib, json, pathlib, re, sys, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 DATA=pathlib.Path(__file__).resolve().parents[1]/'dist/data'
 def load(name,default):
@@ -8,11 +9,39 @@ def load(name,default):
 def save(name,value):
     path=DATA/(name+'.json');tmp=path.with_suffix('.tmp')
     tmp.write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n');tmp.replace(path)
+_next_request = {}
+
+def retry_delay(value, attempt):
+    delay = 15 * 2**attempt
+    if value:
+        try:
+            seconds = int(value)
+        except ValueError:
+            try:
+                seconds = parsedate_to_datetime(value).timestamp() - time.time()
+            except (ValueError, TypeError, OverflowError):
+                return delay
+        delay = max(delay, seconds)
+    return delay
+
 def get(url):
+    host = urllib.parse.urlsplit(url).hostname
+    interval = {'www.ema.europa.eu': 6, 'www.fda.gov': 3}.get(host, 0)
     for attempt in range(3):
         try:
+            if interval:
+                time.sleep(max(0, _next_request.get(host, 0) - time.monotonic()))
+                _next_request[host] = time.monotonic() + interval
             req=urllib.request.Request(url,headers={'User-Agent':'CARTAtlas/1.0 (public research index)'})
             with urllib.request.urlopen(req,timeout=30) as r:return r.read()
+        except urllib.error.HTTPError as exc:
+            if attempt == 2 or exc.code == 412:
+                raise
+            delay = retry_delay((exc.headers or {}).get('Retry-After'), attempt) if exc.code in (429, 503) else 2**attempt
+            if delay > 120:
+                raise
+            print(f'{host} HTTP {exc.code}, retrying in {delay:.1f}s')
+            time.sleep(delay)
         except Exception:
             if attempt==2:raise
             time.sleep(2**attempt)
