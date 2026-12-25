@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-25T06:00:18.090093+00:00",
+  "lastAttempt": "2026-12-25T07:50:48.777754+00:00",
   "lastSuccess": null,
   "mode": "GitHub Actions 每日更新",
   "sources": {
@@ -9,20 +9,48 @@
     "PubMed": {
       "status": "成功",
       "count": 100,
-      "checkedAt": "2026-12-25T06:00:18.090093+00:00"
+      "checkedAt": "2026-12-25T07:50:48.777754+00:00"
     },
     "主管機關監測": {
-      "status": "2 頁失敗・保留舊雜湊",
+      "status": "9 頁失敗・保留舊雜湊",
       "count": 17,
-      "checkedAt": "2026-12-25T06:00:18.090093+00:00",
+      "checkedAt": "2026-12-25T07:50:48.777754+00:00",
       "errors": [
         {
-          "name": "Aucatzyl / EU",
-          "error": "HTTP Error 429: Too Many Requests"
+          "name": "Kymriah / US",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "Yescarta / US",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "Tecartus / US",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "Breyanzi / US",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "Abecma / US",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "Carvykti / US",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "Aucatzyl / US",
+          "error": "HTTP Error 404: Not Found"
         },
         {
           "name": "源瑞達 / CN",
           "error": "HTTP Error 412: Precondition Failed"
+        },
+        {
+          "name": "FDA 細胞與基因治療核准清單",
+          "error": "HTTP Error 404: Not Found"
         }
       ]
     }
