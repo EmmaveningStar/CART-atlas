@@ -20,6 +20,66 @@
     "review": "待人工核對"
   },
   {
+    "id": "pmid-43241945",
+    "title": "Targeting Interleukin-1 to Prevent Immune Effector Cell-Associated Neurotoxicity: A Comparative Real-World Study of Axicabtagene Ciloleucel Therapy in Lymphoma Patients with and without Anakinra Prophylaxis.",
+    "date": "2026-12-25",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241945/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43241943",
+    "title": "Anakinra Prophylaxis in CAR-T Cell Therapy: An Evolving Role, Amidst Persistent Uncertainties.",
+    "date": "2026-12-25",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241943/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43242007",
+    "title": "In Vivo CAR-T Cell Generation Through Combined Chemical and Lentiviral Engineering for Hematologic and Solid Tumor Therapy.",
+    "date": "2026-12-25",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242007/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43241845",
+    "title": "Beyond good and bad: context-dependent effects of gut microbial metabolites on CAR-T cell therapy.",
+    "date": "2026-12-25",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241845/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43241327",
+    "title": "[Frontier advances in precision gene editing for anti-tumor therapy].",
+    "date": "2026-12-25",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241327/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43241335",
+    "title": "Engineering human protein switches for functional control of CARs and transcription factors via oral drug administration.",
+    "date": "2026-12-25",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241335/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43241194",
     "title": "The long and winding road towards CAR T-cell therapy in hepatocellular carcinoma.",
     "date": "2026-12-24",
@@ -5936,66 +5996,6 @@
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42875546/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42876085",
-    "title": "Beyond Viruses: Transposons and CRISPR-Programmable Nonviral Systems for Genome Engineering.",
-    "date": "2026-10-15",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42876085/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42869985",
-    "title": "CRISPRa screen unveils noncanonical NF-κB to boost the antitumor activity of TCR-based CAR-T cells.",
-    "date": "2026-10-14",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42869985/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42873420",
-    "title": "Identification and Characterization of Patient Populations at High Risk for Clostridioides difficile Infection (CDI): A Narrative Review.",
-    "date": "2026-10-14",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42873420/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42864252",
-    "title": "Supportive Care in Multiple Myeloma: Evidence-Based Recommendations From the Intergroupe Francophone du Myélome (IFM).",
-    "date": "2026-10-13",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42864252/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42862024",
-    "title": "CD19 CAR T-cell Escape in Large B-cell Lymphoma: Antigen Density Matters after All.",
-    "date": "2026-10-12",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42862024/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42859877",
-    "title": "Accelerated Glofitamab as Urgent Bridging to CAR T-Cell Therapy in High-Risk Relapsed/Refractory Large B-Cell Lymphoma.",
-    "date": "2026-10-11",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42859877/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   }
