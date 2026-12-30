@@ -1,5 +1,45 @@
 [
   {
+    "id": "pmid-43253902",
+    "title": "Tumor-derived extracellular vesicles as signaling hubs of CAR-T-cell resistance in solid tumors.",
+    "date": "2026-12-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253902/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43253429",
+    "title": "Minimal Residual Disease in CAR T Myeloma Trials: Regulatory Considerations.",
+    "date": "2026-12-29",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253429/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43251415",
+    "title": "From borrowed to bespoke: B and plasma cell depletion in autoimmunity.",
+    "date": "2026-12-29",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251415/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43250996",
+    "title": "Salvage Therapy and Allogeneic Transplantation After Failure of CAR T-Cell Therapy Strategies Targeting Both CD19 and CD22 in R/R B-ALL.",
+    "date": "2026-12-29",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250996/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43248858",
     "title": "Allogeneic CRISPR-engineered CAR-T cells drive potent antitumor activity in solid tumors.",
     "date": "2026-12-28",
@@ -5956,46 +5996,6 @@
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42896923/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42896922",
-    "title": "CAR T cells in autoimmunity: safety first.",
-    "date": "2026-10-19",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42896922/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42895279",
-    "title": "Systemic sclerosis in 2026: emerging paradigms from the World Scleroderma Congress.",
-    "date": "2026-10-19",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42895279/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42890454",
-    "title": "In vivo CAR-T for the treatment of autoimmune diseases: Current progress and future directions.",
-    "date": "2026-10-17",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42890454/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42890208",
-    "title": "Anti-PD-L1 scFv-secreting fifth-generation GD2-CAR T cells enhance antitumor function against GD2-low retinoblastoma.",
-    "date": "2026-10-17",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42890208/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   }
