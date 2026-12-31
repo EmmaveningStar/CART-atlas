@@ -1,8 +1,98 @@
 [
   {
+    "id": "pmid-43256291",
+    "title": "The Logistics of Stem Cells as Living Therapeutics.",
+    "date": "2026-12-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256291/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43256665",
+    "title": "Allogeneic Hematopoietic Stem Cell Transplantation in Multiple Myeloma: A Retrospective Single-Center Experience Over 17 Years.",
+    "date": "2026-12-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256665/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43258839",
+    "title": "Targeting CD70 in hematologic malignancies: from biology to CAR-based cellular therapy.",
+    "date": "2026-12-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258839/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43258838",
+    "title": "Beyond tumor targeting: Exploiting glioma-associated macrophages in CAR-T-cell therapy for glioblastoma.",
+    "date": "2026-12-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258838/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43258684",
+    "title": "CAR T-cell therapy for hematological cancers: current status and future perspectives.",
+    "date": "2026-12-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258684/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43254828",
+    "title": "In vivo CAR-T therapy for pulmonary fibrosis: Advances in non-viral mRNA delivery and translational challenges.",
+    "date": "2026-12-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254828/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43259033",
+    "title": "Beyond cytokine release syndrome: Atypical inflammatory presentations after CAR T-cell therapy.",
+    "date": "2026-12-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259033/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43255377",
+    "title": "Engineering CAR-MAIT cells for tissue-localized cancer immunotherapy.",
+    "date": "2026-12-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255377/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43256205",
+    "title": "An engineered PD-1 receptor-based CAR that binds anti-PD-1 antibodies but not PD-L1 to enhance T-cell functionality.",
+    "date": "2026-12-30",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256205/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43253902",
     "title": "Tumor-derived extracellular vesicles as signaling hubs of CAR-T-cell resistance in solid tumors.",
-    "date": "2026-12-30",
+    "date": "2026-12-29",
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43253902/",
@@ -5906,96 +5996,6 @@
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42911173/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42903593",
-    "title": "Less is more: Low-strength type I interferon signaling enhances CAR T cell therapy.",
-    "date": "2026-10-22",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42903593/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42904142",
-    "title": "Intelligent immunotherapy: AI-driven optimization of CAR-T therapy in hematologic malignancies.",
-    "date": "2026-10-22",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42904142/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42898331",
-    "title": "Minibeam radiation therapy supports CAR T therapy in a rat model of CNS lymphoma.",
-    "date": "2026-10-20",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42898331/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42897795",
-    "title": "Domain Shuffling Builds Synthetic Genes that Boost CAR T-Cell Design.",
-    "date": "2026-10-20",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42897795/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42898659",
-    "title": "Application of CAR-T cell therapy in orthopedics: From bone malignancies to non-malignant musculoskeletal disorders.",
-    "date": "2026-10-20",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42898659/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42900516",
-    "title": "Localized hydrogel depots for CAR-T cell therapy in solid tumors: materials design, cellular fitness and translational deployment.",
-    "date": "2026-10-20",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42900516/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42894313",
-    "title": "Glioblastoma immune landscape remodeling following treatment with CD70-targeted CAR-T cells.",
-    "date": "2026-10-19",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42894313/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42896926",
-    "title": "Innovative therapies in rheumatoid arthritis: CAR T cells and bispecific antibodies.",
-    "date": "2026-10-19",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42896926/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42896923",
-    "title": "Colitis in a patient with SLE treated with CAR T cells: LICATS or not?",
-    "date": "2026-10-19",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42896923/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   }
