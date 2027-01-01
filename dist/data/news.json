@@ -1,5 +1,85 @@
 [
   {
+    "id": "pmid-43263441",
+    "title": "Overcoming medical obsolescence: Development, architecture, and proof of concept of the Generative Living Textbook for the autonomous generation of scientific treatises.",
+    "date": "2027-01-01",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263441/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43263291",
+    "title": "Adoptive T-cell therapy for lung cancer: clinical progress, therapeutic barriers, and future engineering strategies.",
+    "date": "2027-01-01",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263291/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43263242",
+    "title": "Evaluating safety of targeted nanoparticles for RNA delivery: from preclinical studies to clinical translation.",
+    "date": "2027-01-01",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263242/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43262815",
+    "title": "Holistic evaluation of cancer patients beyond tumour assessment: Clinical relevance of body composition and metabolism on routine CT and PET/CT - Report from the 2026 EORTC-ESR joint session.",
+    "date": "2027-01-01",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262815/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43262492",
+    "title": "National Activity of the Italian Group for Bone Marrow and Stem Cell Transplantation (GITMO): A Ten-Year Analysis of Hematopoietic Stem Cell Transplantation and CAR-T Cell Therapy in Italy (2015-2025).",
+    "date": "2026-12-31",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262492/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43262123",
+    "title": "Detection and Quantification of Chimeric Antigen Receptor (CAR) T Cells by Flow Cytometry: Clinical Laboratory Recommendations and Protocols.",
+    "date": "2026-12-31",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262123/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43261872",
+    "title": "Natural Ligand CXCL13-Based CAR-T Cells Achieve Selective and Durable Control of CXCR5+ B-Cell Lymphomas.",
+    "date": "2026-12-31",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261872/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43261842",
+    "title": "Nanoscavenger-Mediated Coordinated Modulation of Biochemical and Biomechanical Checkpoints Potentiates T Cell Cancer Immunotherapy.",
+    "date": "2026-12-31",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261842/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43256291",
     "title": "The Logistics of Stem Cells as Living Therapeutics.",
     "date": "2026-12-30",
@@ -5916,86 +5996,6 @@
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42937295/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42936964",
-    "title": "Advances in HLA desensitization for kidney transplant candidates.",
-    "date": "2026-10-27",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42936964/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42945698",
-    "title": "The summa of ZUMA: Lessons from a decade of CD19-targeted CAR-T trials in B-cell malignancies.",
-    "date": "2026-10-27",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42945698/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42933440",
-    "title": "Zamtocabtagene autoleucel, a tandem CD20-CD19-directed CAR T-cell therapy, for second line treatment of large B-cell lymphoma in patients ineligible for transplantation (DALY 2-EU): primary analysis of an open-label, multicentre, randomised phase 2 study.",
-    "date": "2026-10-26",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42933440/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42926298",
-    "title": "Generation of Murine Chimeric Antigen Receptor T Cells for Adoptive T Cell Therapy for Melanoma.",
-    "date": "2026-10-25",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42926298/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42927201",
-    "title": "Genome-wide CRISPRa screens identify modulators of CAR T survival across diverse tumor cytokine milieus.",
-    "date": "2026-10-25",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42927201/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42920067",
-    "title": "Current and Emerging Therapies for Generalized Myasthenia Gravis: Toward Precision Medicine.",
-    "date": "2026-10-24",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42920067/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42913294",
-    "title": "Antigen persistence after antibody-drug conjugates in urothelial carcinoma: implications for CAR-cell target selection.",
-    "date": "2026-10-23",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42913294/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42911173",
-    "title": "Molecular advancements in targeting fibroblast activation protein (FAP) in cancer therapies.",
-    "date": "2026-10-23",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42911173/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   }
