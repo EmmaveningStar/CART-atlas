@@ -40,6 +40,56 @@
     "review": "自動匯入・未審閱"
   },
   {
+    "id": "pmid-43265113",
+    "title": "Advanced nano-micro therapeutic systems for immune homeostasis regulation of systemic lupus erythematosus.",
+    "date": "2027-01-01",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265113/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43265631",
+    "title": "Targeting membrane-bound Hsp70 with LOX1-based CAR-T cells suppresses pancreatic cancer growth and metastasis.",
+    "date": "2027-01-01",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265631/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43265428",
+    "title": "Banked Allogeneic CD30.CAR-Modified EBV-Specific T Cells Safely Induce Complete Remissions in CD30+ Lymphoma Patients.",
+    "date": "2027-01-01",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265428/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43265425",
+    "title": "Indolent intestinal CAR T-cell lymphoproliferative disorder after ciltacabtagene autoleucel.",
+    "date": "2027-01-01",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265425/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
+    "id": "pmid-43265012",
+    "title": "From the Neuroblastoma Tumor Microenvironment to Next-Generation CAR-Based Therapies.",
+    "date": "2027-01-01",
+    "type": "研究文獻",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265012/",
+    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
+    "review": "自動匯入・未審閱"
+  },
+  {
     "id": "pmid-43262492",
     "title": "National Activity of the Italian Group for Bone Marrow and Stem Cell Transplantation (GITMO): A Ten-Year Analysis of Hematopoietic Stem Cell Transplantation and CAR-T Cell Therapy in Italy (2015-2025).",
     "date": "2026-12-31",
@@ -5946,56 +5996,6 @@
     "type": "研究文獻",
     "source": "PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42936485/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42935544",
-    "title": "From failure to fate: Pressure-driven exhaustion in solid-tumor CAR T-cell therapy.",
-    "date": "2026-10-27",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42935544/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42935367",
-    "title": "An Australian Narrative Review of Adoptive Cellular Therapies in Malignancy: Expanding Indications, Referral Pathways and Safety Beyond Specialist Centres.",
-    "date": "2026-10-27",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42935367/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42945362",
-    "title": "Pharmacological ON/OFF Regulation of CAR T Cells through Estrogen Receptor-Based Stabilization and Targeted Degradation.",
-    "date": "2026-10-27",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42945362/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42944784",
-    "title": "[New developments in immunomodulation of idiopathic inflammatory myopathies].",
-    "date": "2026-10-27",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42944784/",
-    "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
-    "review": "自動匯入・未審閱"
-  },
-  {
-    "id": "pmid-42937295",
-    "title": "Hypoxia-inducible CEA-targeted CAR T-cell therapy for relapsed stage IV non-small cell lung cancer.",
-    "date": "2026-10-27",
-    "type": "研究文獻",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42937295/",
     "summary": "近期收錄文獻；日期為 PubMed 收錄日期，原始發表日期請見來源。未自動判定臨床效益。",
     "review": "自動匯入・未審閱"
   }
